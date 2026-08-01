@@ -1,0 +1,10 @@
+Name: Surbhi Sharma
+
+Role: MERN Stack Developer Intern
+
+Task: Git Workflow Practice
+
+Completed:
+- Pull latest code
+- Created feature branch
+- Learned Git workflow
