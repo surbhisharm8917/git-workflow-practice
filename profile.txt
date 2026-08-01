@@ -3,7 +3,7 @@ Name: Surbhi Sharma
 Role: MERN Stack Developer Intern
 
 Task: Git Workflow Practice
-s
+
 Completed:
 - Pull latest code
 - Created feature branch
